@@ -1,0 +1,43 @@
+# =========================
+# Data
+# =========================
+data/raw/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+.venv/
+venv/
+.env
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# System files
+# =========================
+.DS_Store
+
+# =========================
+# LaTeX build files
+# =========================
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.pdf
+
+docs/report/out/
+docs/research_proposal/out/
